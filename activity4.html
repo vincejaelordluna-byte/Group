@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Single Photo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            color: #1D3557;
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .image-container img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border: 3px solid #1D3557;
+            border-radius: 10px;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .navigation button {
+            background-color: #1D3557;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .navigation button:hover {
+            background-color: #457B9D;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Computer</h1>
+
+    <div class="image-container">
+        <img src="activity4.jpeg" alt="My Photo">
+    </div>
+
+    <div class="navigation">
+
+        <button onclick="showHome()">HOME</button>
+
+        <button onclick="showPrevious()">PREVIOUS</button>
+
+        <button onclick="showNext()">NEXT</button>
+
+    </div>
+
+    <script>
+
+        function showHome() {
+            window.location.href = "index.html";
+        }
+
+        function showPrevious() {
+            window.location.href = "activity3.html";
+        }
+
+        function showNext() {
+            window.location.href = "activity5.html";
+        }
+
+    </script>
+
+</body>
+</html>
+
